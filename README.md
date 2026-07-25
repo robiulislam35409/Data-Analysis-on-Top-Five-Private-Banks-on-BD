@@ -76,24 +76,6 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 -<a href="https://github.com/robiulislam35409/Data-Analysis-on-Top-Five-Private-Banks-on-BD/commit/76342f65e5333fe6a16b057e5ccc28a6a97df305#diff-407ba5e23683e92e903df4a26f94c4230c2d6fa800850de968924fcce6fb416e">Bangladeshi_Banking_Sector_Analysis.pdf</a>
 ---
 
-## Report Structure (PDF)
-
-1. Introduction & Background
-2. Objectives of the Study
-3. Research Questions
-4. Data Source & Methodology
-5. Growth Analysis (CAGR)
-6. Profitability Analysis (ROA/ROE, NPAT vs. EPS)
-7. Asset Quality (NPL Ratio Trend)
-8. Efficiency & Market Share
-9. Bank-wise Findings
-10. Overall Ranking
-11. Recommendations
-12. Limitations of the Study
-13. References
-
----
-
 ## Tools & Skills Used
 
 - **Microsoft Excel** — `INDEX/MATCH`, `SUMIFS`, `IFERROR`, CAGR/YoY formulas, PivotTables, Slicers, dashboard design
