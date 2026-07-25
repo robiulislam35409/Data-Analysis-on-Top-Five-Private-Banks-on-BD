@@ -4,7 +4,7 @@ A data-analyst style research report comparing the five-year financial performan
 
 ---
 
-##About This Project
+## About This Project
 
 This project applies core financial-analytics techniques — **CAGR, Year-over-Year (YoY) growth, profitability ratios, asset-quality trends, earnings-quality analysis, and market-share analysis** — to publicly disclosed bank financials, in order to identify which banks are performing well and which show signs of weakness over FY2021–FY2025.
 
@@ -12,7 +12,7 @@ The output is a structured, report-style document suitable for a portfolio, an a
 
 ---
 
-##Objectives
+## Objectives
 
 1. Evaluate and compare the financial performance of the five banks using officially reported annual figures.
 2. Measure growth trajectories of assets, deposits, and loans & advances via CAGR and YoY analysis.
@@ -25,7 +25,7 @@ The output is a structured, report-style document suitable for a portfolio, an a
 
 ---
 
-##Research Questions
+## Research Questions
 
 - Which bank recorded the highest growth in assets, deposits, and loans (FY2021–FY2025)?
 - Which bank shows the strongest, most consistent profitability (ROA, ROE, NPAT growth)?
@@ -38,7 +38,7 @@ The output is a structured, report-style document suitable for a portfolio, an a
 
 ---
 
-##Data & Methodology
+## Data & Methodology
 
 **Data source:** Audited annual reports (FY2021–FY2025) published on the official investor-relations pages of each bank — see [References](#-references) below. Metrics used: Total Assets, Total Deposits, Total Loans & Advances, Operating Profit, Net Profit After Tax (NPAT), Earnings Per Share (EPS), Return on Assets (ROA), Return on Equity (ROE), and Non-Performing Loan (NPL) Ratio.
 
@@ -57,7 +57,7 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-##Key Findings (Summary)
+## Key Findings (Summary)
 
 | Rank | Bank | Strength | Concern |
 |---|---|---|---|
@@ -71,12 +71,12 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-##Repository Contents
+## Repository Contents
 -<a href="https://github.com/robiulislam35409/Data-Analysis-on-Top-Five-Private-Banks-on-BD/commit/76342f65e5333fe6a16b057e5ccc28a6a97df305#diff-eaaf9c76c4ec3d2d847a544003cd05bc35513fe95c0f5e69590bc866f2fb0b24">Bangladeshi_Banking_Sector_Analysis.xlsx</a><br>
 -<a href="https://github.com/robiulislam35409/Data-Analysis-on-Top-Five-Private-Banks-on-BD/commit/76342f65e5333fe6a16b057e5ccc28a6a97df305#diff-407ba5e23683e92e903df4a26f94c4230c2d6fa800850de968924fcce6fb416e">Bangladeshi_Banking_Sector_Analysis.pdf</a>
 ---
 
-##Report Structure (PDF)
+## Report Structure (PDF)
 
 1. Introduction & Background
 2. Objectives of the Study
@@ -94,7 +94,7 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-##Tools & Skills Used
+## Tools & Skills Used
 
 - **Microsoft Excel** — `INDEX/MATCH`, `SUMIFS`, `IFERROR`, CAGR/YoY formulas, PivotTables, Slicers, dashboard design
 - **Microsoft Word** — structured report writing, data tables, hyperlinked references
@@ -102,7 +102,7 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-##Limitations
+## Limitations
 
 - Limited to five private commercial banks; excludes state-owned and foreign banks operating in Bangladesh.
 - ROA/ROE compared only for FY2025; a full five-year ratio trend would add further depth.
@@ -111,7 +111,7 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-##References
+## References
 
 - **BRAC Bank PLC.** (2025). *Annual Reports, FY2021–FY2025.* https://www.legacy.bracbank.com/en/investor-relations
 - **City Bank PLC.** (2025). *Annual Reports, FY2021–FY2025.* https://www.citybankplc.com/reports
@@ -121,6 +121,6 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-##Disclaimer
+## Disclaimer
 
 This project is prepared for educational and portfolio purposes only. It does not constitute investment, credit, or financial advice. All figures are drawn from publicly available annual reports; readers should verify current data directly from each bank's official website before making any financial decisions.
