@@ -1,6 +1,6 @@
 # Comparative Financial Performance Analysis — Bangladeshi Banking Sector (FY2021–FY2025)
 
-A data-analyst style research report comparing the five-year financial performance of five major private commercial banks in Bangladesh: **BRAC Bank PLC, City Bank PLC, Eastern Bank PLC, Dutch-Bangla Bank PLC, and Prime Bank PLC**. The report is delivered as a formatted Word document (`.docx`) built on top of an Excel-based financial dataset and dashboard.
+A data-analyst style research report comparing the five-year financial performance of five major private commercial banks in Bangladesh: **BRAC Bank PLC, City Bank PLC, Eastern Bank PLC, Dutch-Bangla Bank PLC, and Prime Bank PLC**. 
 
 ---
 
