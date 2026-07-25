@@ -102,15 +102,6 @@ The underlying calculations (raw data, dashboard, pivot tables, and 18 charts) w
 
 ---
 
-## Limitations
-
-- Limited to five private commercial banks; excludes state-owned and foreign banks operating in Bangladesh.
-- ROA/ROE compared only for FY2025; a full five-year ratio trend would add further depth.
-- Based purely on quantitative, reported figures — governance, management quality, and macroeconomic context are not incorporated.
-- Dutch-Bangla Bank PLC figures in the source dataset carry an extra decimal place, suggesting a possible unit/rounding difference; this does not change the direction of the findings but should be cross-checked against the original annual report.
-
----
-
 ## References
 
 - **BRAC Bank PLC.** (2025). *Annual Reports, FY2021–FY2025.* https://www.legacy.bracbank.com/en/investor-relations
